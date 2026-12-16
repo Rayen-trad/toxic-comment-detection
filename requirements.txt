@@ -1,0 +1,5 @@
+torch==2.14.1
+transformers==5.27.1
+fastapi==0.168.1
+uvicorn==0.58.0
+pymongo==4.20.3

@@ -1,0 +1,7 @@
+.venv/
+data/
+models/
+reports/test_predictions*.csv
+.github/modernize/
+__pycache__/
+.ipynb_checkpoints/
